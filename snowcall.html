@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<!--
+
+   ██╗  ██╗████████╗██████╗ ███████╗███╗   ███╗███████╗
+   ╚██╗██╔╝╚══██╔══╝██╔══██╗██╔════╝████╗ ████║██╔════╝
+    ╚███╔╝    ██║   ██████╔╝█████╗  ██╔████╔██║█████╗
+    ██╔██╗    ██║   ██╔══██╗██╔══╝  ██║╚██╔╝██║██╔══╝
+   ██╔╝ ██╗   ██║   ██║  ██║███████╗██║ ╚═╝ ██║███████╗
+   ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝╚══════╝
+ ██╗    ██╗███████╗ █████╗ ████████╗██╗  ██╗███████╗██████╗
+ ██║    ██║██╔════╝██╔══██╗╚══██╔══╝██║  ██║██╔════╝██╔══██╗
+ ██║ █╗ ██║█████╗  ███████║   ██║   ███████║█████╗  ██████╔╝
+ ██║███╗██║██╔══╝  ██╔══██║   ██║   ██╔══██║██╔══╝  ██╔══██╗
+ ╚███╔███╔╝███████╗██║  ██║   ██║   ██║  ██║███████╗██║  ██║
+  ╚══╝╚══╝ ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+
+          WE're the ones who innovate, not imitate.
+
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="preconnect" href="https://community.xtremewx.com" />
+<script>document.documentElement.classList.add('js');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Snowcall predicts snow days, delays and closings for every US school district, hour by hour all night, then tells you the moment your school makes the call. Free, from Xtreme Weather." />
+<meta name="theme-color" content="#0d0d18" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<title>Snowcall by Xtreme Weather • Snow Day Chances for Every School</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://discord.com" />
+<link rel="preload" as="font" href="fonts/DrukWideBold.woff2" type="font/woff2" crossorigin />
+<link rel="preload" as="font" href="fonts/MusticaPro-SemiBold.woff2" type="font/woff2" crossorigin />
+<link rel="preload" as="font" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-brands-400.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/webfonts/fa-solid-900.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+<link rel="stylesheet" href="snowball.css">
+<link rel="stylesheet" href="community.css">
+<link rel="canonical" href="https://xtremewx.com/snowcall" />
+<meta property="og:site_name" content="Xtreme Weather" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Snowcall by Xtreme Weather • Snow Day Chances for Every School" />
+<meta property="og:description" content="Snowcall predicts snow days, delays and closings for every US school district, hour by hour all night, then tells you the moment your school makes the call. Free, from Xtreme Weather." />
+<meta property="og:url" content="https://xtremewx.com/snowcall" />
+<meta property="og:image" content="https://xtremewx.com/assets/og-whatevertheweather.jpg" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="900" />
+<meta property="og:image:alt" content="Whatever the Weather: Xtreme Weather" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Snowcall by Xtreme Weather • Snow Day Chances for Every School" />
+<meta name="twitter:description" content="Snowcall predicts snow days, delays and closings for every US school district, hour by hour all night, then tells you the moment your school makes the call. Free, from Xtreme Weather." />
+<meta name="twitter:image" content="https://xtremewx.com/assets/og-whatevertheweather.jpg" />
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Snowcall by Xtreme Weather",
+    "url": "https://xtremewx.com/snowcall",
+    "description": "Snowcall predicts snow days, delays and closings for every US school district, hour by hour all night, then tells you the moment your school makes the call. Free, from Xtreme Weather.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Xtreme Weather",
+      "url": "https://xtremewx.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Xtreme Weather",
+      "url": "https://xtremewx.com/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://xtremewx.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About Us",
+        "item": "https://xtremewx.com/snowcall"
+      }
+    ]
+  }
+]
+</script>
+<style>
+.sc-hero-icon{width:112px;height:112px;border-radius:26px;margin:0 auto 22px;display:block;box-shadow:0 18px 50px rgba(30,206,222,.25)}
+.sc-by{font-family:'Mustica Pro',sans-serif;opacity:.7;margin:-6px 0 14px;letter-spacing:.04em}
+.sc-cta{display:inline-flex;gap:10px;align-items:center;margin-top:26px;padding:14px 26px;border-radius:999px;background:#fff;color:#0b1020;font-weight:700;text-decoration:none}
+.sc-cta.soon{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);cursor:default}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.sc-card{padding:22px;border-radius:22px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09)}
+.sc-card i{font-size:22px;color:#3BFAFF;margin-bottom:12px;display:block}
+.sc-card h3{font-family:'Druk Wide',sans-serif;font-size:16px;margin:0 0 8px}
+.sc-card p{margin:0;opacity:.75;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="page-decor" aria-hidden="true"><i class="fas fa-bolt"></i><i class="fas fa-tornado"></i><i class="fas fa-triangle-exclamation"></i><i class="fas fa-snowflake"></i><i class="fas fa-cloud-bolt"></i><i class="fas fa-cloud"></i><i class="fas fa-cloud-rain"></i><i class="fas fa-cloud-showers-heavy"></i><i class="fas fa-sun"></i><i class="fas fa-cloud-sun"></i><i class="fas fa-wind"></i><i class="fas fa-droplet"></i><i class="fas fa-umbrella"></i><i class="fas fa-smog"></i><i class="fas fa-temperature-half"></i><i class="fas fa-hurricane"></i></div>
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="nav-left">
+            <button class="nav-btn-circle hamburger" id="mobile-trigger" onclick="sbToggleMobileMenu()" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="/" style="display:flex;align-items:center;text-decoration:none;">
+                <img src="assets/xtreme-logo-small.png" alt="Xtreme Weather" width="40" height="40" class="logo" fetchpriority="high">
+            </a>
+        </div>
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="https://radar.xtremewx.com" target="_blank" rel="noopener">Radar</a></li>
+                <li class="has-dropdown" data-menu="community"><a href="#">Community <i class="fas fa-chevron-down dropdown-arrow"></i></a></li>
+                <li class="has-dropdown" data-menu="info"><a href="#">Information <i class="fas fa-chevron-down dropdown-arrow"></i></a></li>
+                <li><a href="snowball">Snowball</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <a href="https://apps.apple.com/us/app/xtreme-weather-pro-radar/id6744540041" target="_blank" rel="noopener" class="nav-app-btn"><i class="fas fa-mobile-screen-button"></i> Get the App</a>
+        </div>
+    </div>
+</nav>
+
+<div class="mega-menu mega-menu-2col" id="community-mega-menu">
+    <div class="mega-menu-container">
+        <div class="mega-column">
+            <div class="mega-header">Community</div>
+            <a href="staff" class="mega-item"><i class="fas fa-users"></i><div class="mega-item-text"><span class="title">Staff</span><span class="desc">Meet the team</span></div></a>
+            <a href="coverage-experts" class="mega-item"><i class="fas fa-chart-column"></i><div class="mega-item-text"><span class="title">Coverage</span><span class="desc">Information &amp; Experts</span></div></a>
+            <a href="donators" class="mega-item"><i class="fas fa-heart"></i><div class="mega-item-text"><span class="title">Donators</span><span class="desc">Community supporters</span></div></a>
+        </div>
+        <div class="mega-column">
+            <div class="mega-header">&nbsp;</div>
+            <a href="charter" class="mega-item"><i class="fas fa-scroll"></i><div class="mega-item-text"><span class="title">Charter</span><span class="desc">Community standards</span></div></a>
+            <a href="ban-appeal" class="mega-item"><i class="fas fa-gavel"></i><div class="mega-item-text"><span class="title">Ban Appeal</span><span class="desc">Appeal an action</span></div></a>
+            <a href="glossary" class="mega-item"><i class="fas fa-book"></i><div class="mega-item-text"><span class="title">Glossary</span><span class="desc">Terms to know</span></div></a>
+        </div>
+    </div>
+</div>
+
+<div class="mega-menu mega-menu-2col" id="info-mega-menu">
+    <div class="mega-menu-container">
+        <div class="mega-column">
+            <div class="mega-header">Information</div>
+            <a href="about" class="mega-item"><i class="fas fa-circle-info"></i><div class="mega-item-text"><span class="title">About</span><span class="desc">Our story &amp; mission</span></div></a>
+            <a href="terms" class="mega-item"><i class="fas fa-file-contract"></i><div class="mega-item-text"><span class="title">Terms of Service</span><span class="desc">Rules of use</span></div></a>
+            <a href="privacy" class="mega-item"><i class="fas fa-user-shield"></i><div class="mega-item-text"><span class="title">Privacy Policy</span><span class="desc">Your data &amp; rights</span></div></a>
+        </div>
+        <div class="mega-column">
+            <div class="mega-header">&nbsp;</div>
+            <a href="contact" class="mega-item"><i class="fas fa-envelope"></i><div class="mega-item-text"><span class="title">Contact</span><span class="desc">Get in touch</span></div></a>
+            <a href="https://status.xtremewx.com/" target="_blank" rel="noopener" class="mega-item"><i class="fas fa-heart-pulse"></i><div class="mega-item-text"><span class="title">System Status</span><span class="desc">Uptime &amp; incidents</span></div></a>
+        </div>
+    </div>
+</div>
+
+<div class="mobile-menu-overlay" id="sb-mobile-menu" onclick="sbCloseMobileMenu(event)">
+    <div class="mobile-view main-view" id="sb-mobile-main-view">
+        <div class="mobile-centered-content">
+            <a href="/" class="mobile-big-link">Home</a>
+            <a href="https://radar.xtremewx.com" target="_blank" rel="noopener" class="mobile-big-link">Radar</a>
+            <button class="mobile-big-link" onclick="sbOpenSubMenu('community')">Community<span class="tiny-arrow"><i class="fas fa-chevron-right"></i></span></button>
+            <button class="mobile-big-link" onclick="sbOpenSubMenu('info')">Information<span class="tiny-arrow"><i class="fas fa-chevron-right"></i></span></button>
+            <a href="snowball" class="mobile-big-link">Snowball</a>
+            <a href="https://apps.apple.com/us/app/xtreme-weather-pro-radar/id6744540041" target="_blank" rel="noopener" class="mobile-big-link">Get the App</a>
+        </div>
+    </div>
+    <div class="mobile-view sub-view" id="sb-sub-community">
+        <button class="mobile-back-btn" onclick="sbCloseSubMenu()"><i class="fas fa-chevron-left"></i></button>
+        <div class="mobile-sub-list">
+            <a href="staff" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-users"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Staff</span></span></a>
+            <a href="coverage-experts" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-chart-column"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Coverage</span></span></a>
+            <a href="donators" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-heart"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Donators</span></span></a>
+            <a href="charter" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-scroll"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Charter</span></span></a>
+            <a href="ban-appeal" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-gavel"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Ban Appeal</span></span></a>
+            <a href="glossary" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-book"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Glossary</span></span></a>
+        </div>
+    </div>
+    <div class="mobile-view sub-view" id="sb-sub-info">
+        <button class="mobile-back-btn" onclick="sbCloseSubMenu()"><i class="fas fa-chevron-left"></i></button>
+        <div class="mobile-sub-list">
+            <a href="about" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-circle-info"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">About</span></span></a>
+            <a href="terms" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-file-contract"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Terms of Service</span></span></a>
+            <a href="privacy" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-user-shield"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Privacy Policy</span></span></a>
+            <a href="contact" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-envelope"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">Contact</span></span></a>
+            <a href="https://status.xtremewx.com/" target="_blank" rel="noopener" class="mobile-sub-item"><span class="mobile-sub-icon"><i class="fas fa-heart-pulse"></i></span><span class="mobile-sub-item-text"><span class="mobile-sub-item-name">System Status</span></span></a>
+        </div>
+    </div>
+</div>
+<main class="community-page">
+
+  <section class="page-hero">
+    <div class="section-inner">
+      <img class="sc-hero-icon" src="assets/snowcall-icon.png" width="112" height="112" alt="Snowcall app icon">
+      <h1 class="section-title">Snowcall</h1>
+      <p class="sc-by">by Xtreme Weather</p>
+      <p class="section-body">
+        Know before the call. Snow day chances for every school in the US, updated every hour all night,
+        and an alert the moment your school closes or delays.
+      </p>
+      <span class="sc-cta soon"><i class="fab fa-apple"></i> Coming soon to the App Store</span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-inner">
+      <h2 class="section-heading">What it does</h2>
+      <div class="sc-grid">
+        <div class="sc-card"><i class="fas fa-school"></i><h3>Every school</h3><p>Over 17,000 school districts, each with its own chance of a closing or delay, refreshed every hour through the night.</p></div>
+        <div class="sc-card"><i class="fas fa-brain"></i><h3>Learns each district</h3><p>Three inches shuts some towns down and barely slows others. Snowcall learned every district's habits from three winters of its real calls.</p></div>
+        <div class="sc-card"><i class="fas fa-bell"></i><h3>The call, fast</h3><p>Snowcall watches districts' own websites and feeds. When yours posts, you get an alert, usually within minutes.</p></div>
+        <div class="sc-card"><i class="fas fa-hand-point-up"></i><h3>Call it</h3><p>Think it's a snow day? Make your call the night before, see how everyone at your school called it, and build a streak.</p></div>
+        <div class="sc-card"><i class="fas fa-mobile-screen"></i><h3>Widgets &amp; Live Activities</h3><p>Your school's chance on your Home Screen and Lock Screen, live through the night of a storm.</p></div>
+        <div class="sc-card"><i class="fas fa-user-shield"></i><h3>Free, no account</h3><p>No sign-up, no names, no emails. Just pick your school.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-inner">
+      <h2 class="section-heading">Frequently asked questions</h2>
+      <div class="faq">
+        <div class="faq-item" style="--i:0"><button class="faq-q" aria-expanded="false"><span>How does Snowcall predict a snow day?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p class="faq-answer">Every hour it reads NOAA's HRRR forecast for how much snow and ice falls before the first bus, how cold the morning gets and the wind, then weighs it against your district's own record, what the districts around you are doing, and what's already on the ground.</p></div></div></div>
+        <div class="faq-item" style="--i:1"><button class="faq-q" aria-expanded="false"><span>Is it free?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p class="faq-answer">Yes. Snowcall is free, with no account needed.</p></div></div></div>
+        <div class="faq-item" style="--i:2"><button class="faq-q" aria-expanded="false"><span>Who makes Snowcall?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p class="faq-answer">Xtreme Weather, the same team behind the Xtreme Weather app, radar and community.</p></div></div></div>
+        <div class="faq-item" style="--i:3"><button class="faq-q" aria-expanded="false"><span>What data does it keep?</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
+          <div class="faq-a-wrap"><div class="faq-a"><p class="faq-answer">Only what alerts need: a push token and the districts you follow. Read the <a href="snowcall-privacy">Snowcall privacy policy</a>.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-brand-section">
+            <div class="footer-brand-identity">
+                <img src="assets/xtreme-logo-small.png" width="68" height="68" loading="lazy" decoding="async" alt="Xtreme Weather" class="footer-logo">
+                <div class="footer-brand-text">
+                    <span class="footer-brand-name">Xtreme Weather</span>
+                    <span class="footer-tagline">Whatever the weather, we have you covered</span>
+                </div>
+            </div>
+            <p class="footer-description">
+                Xtreme Weather helps you stay ahead of the storm with intuitive tools and the best community.
+            </p>
+
+        </div>
+        <div class="footer-nav-section">
+            <div class="footer-socials">
+                <a href="https://discord.gg/xtremeweather" target="_blank" rel="noopener" class="social-btn social-pill" aria-label="Discord"><i class="fab fa-discord"></i><span>Discord</span></a>
+                <a href="https://x.com/joinxtremewx" target="_blank" rel="noopener" class="social-btn" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            </div>
+            <nav class="footer-links">
+                <a href="charter" class="footer-link">Charter</a>
+                <a href="contact" class="footer-link">Contact</a>
+                <a href="https://status.xtremewx.com/" target="_blank" rel="noopener" class="footer-link">Status</a>
+                <a href="terms" class="footer-link">Terms</a>
+                <a href="privacy" class="footer-link">Privacy</a>
+            </nav>
+        </div>
+    </div>
+    <div class="footer-center-row">
+        <a class="footer-wrn" href="https://www.weather.gov/wrn/ambassadors" target="_blank" rel="noopener">
+            <img src="assets/wrn.png" width="300" height="98" loading="lazy" decoding="async" alt="WRN Logo" class="footer-wrn-logo">
+            <span class="footer-wrn-text">A proud Weather-Ready Nation Ambassador</span>
+        </a>
+    </div>
+    <div class="footer-copyright">
+        &copy; 2022-2026 Xtreme Weather. All rights reserved.
+    </div>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+document.querySelectorAll('.faq-q').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var open = btn.parentElement.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+</script>
+</body>
+</html>
