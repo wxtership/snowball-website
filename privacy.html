@@ -318,19 +318,39 @@
 
         <div class="legal-section" id="snowcall">
           <h2><span class="legal-num">05</span> Snowcall (the app)</h2>
-          <p>Snowcall is our iPhone app that predicts school closings and delays and alerts you when your school makes the call. It is built to work without knowing who you are: there are no accounts, names, emails, or phone numbers. Depending on what you use, it may process:</p>
+          <p>Snowcall is our iPhone app that predicts school closings and delays for bad weather and alerts you when your school makes the call. We built it to work without knowing who you are. This section is Snowcall's complete privacy policy.</p>
+
+          <h3>What Snowcall collects</h3>
+          <p><strong>Nothing to sign up.</strong> There are no accounts, names, emails, or phone numbers.</p>
           <ul>
-            <li><strong>Notifications:</strong> your device's push token (a random ID from Apple), the schools you follow, and your alert settings, used only to send the alerts you asked for. Live Activities work the same way.</li>
-            <li><strong>Predictions:</strong> if you predict whether your school will close, Apple's App Attest confirms the vote came from the real app on a real iPhone. We store a scrambled ID made from a key on your phone, the school, the day, and your yes/no, none of it tied to you.</li>
-            <li><strong>Closing reports:</strong> if you send one, the school, what you reported, the date, and any link or note you add.</li>
-            <li><strong>Sharing and alert timing:</strong> counts of which share button was used for which school, and when an alert arrived and was opened, with a random install ID.</li>
-            <li><strong>Location:</strong> if you tap "Use my location," it is used on your phone to sort nearby schools and is never sent to us.</li>
+            <li><strong>Notifications:</strong> if you turn them on, your device's push token (a random ID from Apple that lets us send an alert to this app on this phone), the schools you follow, and your alert settings. If you start a Live Activity, its push token and the school it's for. We use these only to send the alerts you asked for.</li>
+            <li><strong>Predictions ("Will there be a snow day?"):</strong> to keep votes fair, the app uses Apple's App Attest to prove a vote came from the real Snowcall app on a real iPhone. Your phone makes a key that never leaves it; we store the key's public part, a counter, and a scrambled (hashed) ID made from it, plus the school, the day, and your yes/no. None of this is tied to your name, your Apple ID, or your push token.</li>
+            <li><strong>Closing reports:</strong> if you send one, we keep the school, what you reported, the date, and the link or note you chose to add.</li>
+            <li><strong>Sharing:</strong> when you tap a share button we count which button and which school, nothing about you. If you share to Snapchat or another app, that app's own privacy policy applies to what you post there.</li>
+            <li><strong>Alert timing:</strong> to check how fast alerts arrive, the app reports when an alert reached the phone and when it was opened, with a random install ID that isn't tied to you.</li>
+            <li><strong>Location:</strong> if you tap "Use my location" to find nearby schools, your location is used on your phone to sort schools by distance. It is not sent to us or stored.</li>
+            <li><strong>Server logs:</strong> our servers briefly log requests (IP address, time, the page requested) to keep things running and secure. We don't use them to identify you.</li>
           </ul>
-          <p>Snowcall uses Apple (notifications, App Attest, Apple Weather), Mapbox (maps, with usage reporting turned off), and Cloudflare (delivery and protection). Anthropic's Claude reads school districts' <em>public</em> announcements to confirm real closings; no information about you is sent to it. Turning off notifications or deleting the app removes your push token automatically.</p>
-          <div class="legal-callout info">
-            <span class="legal-callout-label">Full details</span>
-            The complete Snowcall policy is at <a href="snowcall-privacy">xtremewx.com/snowcall-privacy</a>.
-          </div>
+
+          <h3>What Snowcall doesn't do</h3>
+          <ul>
+            <li>No advertising IDs, no tracking across apps or websites, no analytics SDKs, no selling or sharing your data.</li>
+            <li>No data from children or anyone else beyond what's listed above. Snowcall is safe for students to use.</li>
+          </ul>
+
+          <h3>Services Snowcall uses</h3>
+          <ul>
+            <li><strong>Apple</strong> delivers notifications and Live Activities, checks App Attest, and provides Apple Weather conditions at a school's location.</li>
+            <li><strong>Mapbox</strong> draws the map. We turn off Mapbox's usage reporting in the app.</li>
+            <li><strong>Cloudflare</strong> delivers Snowcall's data quickly and protects our servers.</li>
+            <li><strong>Anthropic's Claude</strong> reads school districts' <em>public</em> announcements to confirm a real closing. No information about you is ever sent to it.</li>
+          </ul>
+
+          <h3>Where the forecasts come from</h3>
+          <p>Public weather data: NOAA's forecast models and radar, National Weather Service alerts (via the Iowa Environmental Mesonet), weather stations from NOAA's MADIS network (including Citizen Weather Observer Program stations), state road sensors, and school districts' own public announcements. We link to the district's announcement and don't copy its text. A chance is a forecast, not a promise: your district's announcement is the final word.</p>
+
+          <h3>Deleting your Snowcall data</h3>
+          <p>Turn off notifications for Snowcall in iOS Settings or delete the app: your push token stops working and is removed from our server automatically. Unfollowing a school removes it from what we store. For anything else, email <a href="mailto:support@xtremewx.com">support@xtremewx.com</a> and we'll delete it.</p>
         </div>
 
         <div class="legal-section" id="retention">
