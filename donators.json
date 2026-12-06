@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-21T23:28:24.035Z",
+  "updatedAt": "2026-12-06T00:41:28.000Z",
   "updatedBy": {
     "id": "system",
     "tag": "auto-sync (donation)"
@@ -7,10 +7,10 @@
   "guild": {
     "id": "1077714936056250388",
     "name": "Xtreme Weather",
-    "memberCount": 7561
+    "memberCount": 7588
   },
-  "allTimeTotal": 1069.44,
-  "monthlyRaised": 16.75,
+  "allTimeTotal": 1074.44,
+  "monthlyRaised": 5,
   "monthlyGoal": 50,
   "tiers": [
     {
@@ -19,16 +19,24 @@
       "members": [
         {
           "username": "dynafolf",
-          "displayName": "??? (Pike County, PA)",
+          "displayName": "? (Pike County, PA)",
           "avatar": "assets/avatars/1324763970271314023.png",
           "banner": null,
           "amount": 5,
           "donatedAt": "2026-05-19T15:58:40.000Z"
         },
         {
-          "username": "username.0_0.",
+          "username": "starzoneeee_xp",
+          "displayName": "❄️・SYRUS・ ❄️ ・COLUMBUS OH",
+          "avatar": "assets/avatars/1020878856829292614.png",
+          "banner": null,
+          "amount": 2,
+          "donatedAt": "2025-06-21T05:43:05.000Z"
+        },
+        {
+          "username": "deleted_user_8af214bffde9",
           "displayName": "$ Death {GE, TBS}",
-          "avatar": "assets/avatars/1326976601673568380.png",
+          "avatar": "assets/avatars/default-2.png",
           "banner": null,
           "amount": 1,
           "donatedAt": "2025-06-22T00:00:00.000Z"
@@ -51,7 +59,7 @@
         },
         {
           "username": "centralcarolinawx",
-          "displayName": "CarolinaP",
+          "displayName": "carolina",
           "avatar": "assets/avatars/1020807595579154544.png",
           "banner": null,
           "amount": 5.55,
@@ -90,16 +98,8 @@
           "donatedAt": "2026-04-27T00:20:15.000Z"
         },
         {
-          "username": "wxoutlaw",
-          "displayName": "FrostBight",
-          "avatar": "assets/avatars/626259765537800212.png",
-          "banner": null,
-          "amount": 69.67,
-          "donatedAt": "2026-04-27T01:55:39.000Z"
-        },
-        {
           "username": "gabrielkramp.",
-          "displayName": "Gabriel Kramp (Lynchburg VA)",
+          "displayName": "Gabriel Kramp (Central MA)",
           "avatar": "assets/avatars/1298379997689679966.png",
           "banner": null,
           "amount": 40,
@@ -114,8 +114,8 @@
           "donatedAt": "2026-01-24T00:43:24.000Z"
         },
         {
-          "username": "hay.wyd",
-          "displayName": "hayden is SO tuff (Lima OH)",
+          "username": "flash.in.the.pan",
+          "displayName": "hayden is TUFF (Lima, OH)",
           "avatar": "assets/avatars/998607936031035412.png",
           "banner": null,
           "amount": 1,
@@ -130,14 +130,6 @@
           "donatedAt": "2026-07-01T20:33:07.000Z"
         },
         {
-          "username": "jpseasmocksxreborn",
-          "displayName": "JP’s EAS MocksX (Bibb County,GA)",
-          "avatar": "assets/avatars/1540886926415110194.png",
-          "banner": null,
-          "amount": 1,
-          "donatedAt": "2026-09-12T01:16:34.000Z"
-        },
-        {
           "username": "kodsterpro",
           "displayName": "Kodster (Greenville, SC)",
           "avatar": "assets/avatars/538124101047418886.png",
@@ -147,7 +139,7 @@
         },
         {
           "username": "ldncwx",
-          "displayName": "ldncwx",
+          "displayName": "Leldon:)",
           "avatar": "assets/avatars/1478266467307884636.png",
           "banner": null,
           "amount": 25,
@@ -210,6 +202,14 @@
           "donatedAt": "2026-07-03T04:22:50.000Z"
         },
         {
+          "username": "rock_pebble122",
+          "displayName": "rock",
+          "avatar": "assets/avatars/901700314216947712.png",
+          "banner": null,
+          "amount": 12,
+          "donatedAt": "2026-04-19T16:00:18.000Z"
+        },
+        {
           "username": "rtwproductions",
           "displayName": "RTW (Parker County, TX)",
           "avatar": "assets/avatars/1085767966118920233.png",
@@ -234,28 +234,20 @@
           "donatedAt": "2026-07-06T20:39:37.000Z"
         },
         {
-          "username": "rock_pebble122",
-          "displayName": "Stone",
-          "avatar": "assets/avatars/901700314216947712.png",
-          "banner": null,
-          "amount": 12,
-          "donatedAt": "2026-04-19T16:00:18.000Z"
-        },
-        {
-          "username": "starzoneeee_xp",
-          "displayName": "SYRUS ☆ ・COLUMBUS OH",
-          "avatar": "assets/avatars/1020878856829292614.png",
-          "banner": null,
-          "amount": 2,
-          "donatedAt": "2025-06-21T05:43:05.000Z"
-        },
-        {
           "username": "tiggre2",
           "displayName": "tiger (Hanoi, Vietnam)",
           "avatar": "assets/avatars/1409029489119461397.png",
           "banner": null,
           "amount": 0.99,
           "donatedAt": "2026-04-20T00:00:00.000Z"
+        },
+        {
+          "username": ".williscool2009",
+          "displayName": "Will-Is-Cool (LSX, SW IL)",
+          "avatar": "assets/avatars/695976717772128319.png",
+          "banner": null,
+          "amount": 5,
+          "donatedAt": "2026-12-06T00:40:38.000Z"
         },
         {
           "username": "unguidedgod",
