@@ -8,5 +8,10 @@ User-agent: MJ12bot
 User-agent: DotBot
 Disallow: /
 
+# Perplexity's index crawler read 64,656 Snowcall pages in five hours on 12/07 and ran out the daily request budget.
+# Perplexity-User (a page fetched when someone asks Perplexity a question) is a different agent and stays allowed.
+User-agent: PerplexityBot
+Disallow: /snowcall/
+
 Sitemap: https://xtremewx.com/sitemap.xml
 Sitemap: https://xtremewx.com/snowcall/sitemap.xml
