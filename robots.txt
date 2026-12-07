@@ -1,5 +1,12 @@
 User-agent: *
 Allow: /
 
+# SEO-tool crawlers: no help to search rankings, and they use up the Snowcall pages' daily request budget
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+Disallow: /
+
 Sitemap: https://xtremewx.com/sitemap.xml
 Sitemap: https://xtremewx.com/snowcall/sitemap.xml
