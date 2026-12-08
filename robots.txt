@@ -17,4 +17,4 @@ User-agent: PerplexityBot
 Disallow: /snowcall/
 
 Sitemap: https://xtremewx.com/sitemap.xml
-Sitemap: https://xtremewx.com/snowcall/sitemap.xml
+Sitemap: https://snowcall.xtremewx.com/sitemap.xml

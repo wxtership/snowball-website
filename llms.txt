@@ -24,9 +24,9 @@ The glossary explains 570+ weather terms in plain English, maintained by the com
 
 ## Snowcall: will my school be closed?
 
-- [Snowcall](https://xtremewx.com/snowcall/): a live chance of a snow day (closing, delay or remote day) for every US public school district and its schools, updated every hour, with the district's actual call posted within minutes
-- [Snowcall for AI assistants](https://xtremewx.com/snowcall/llms.txt): how its pages are laid out and today's highest chances
-- [Closings right now](https://xtremewx.com/snowcall/closings)
+- [Snowcall](https://snowcall.xtremewx.com/): a live chance of a snow day (closing, delay or remote day) for every US public school district and its schools, updated every hour, with the district's actual call posted within minutes
+- [Snowcall for AI assistants](https://snowcall.xtremewx.com/llms.txt): how its pages are laid out and today's highest chances
+- [Closings right now](https://snowcall.xtremewx.com/closings)
 
 ## About
 
