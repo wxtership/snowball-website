@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-10-22T01:47:53.856Z",
+  "updatedAt": "2026-12-09T19:09:31.532Z",
   "updatedBy": {
-    "id": "1133479873155956878",
-    "tag": "silliphilly"
+    "id": "655579190711681033",
+    "tag": "speedtape_3995"
   },
   "guild": {
     "id": "1077714936056250388",
     "name": "Xtreme Weather",
-    "memberCount": 7581
+    "memberCount": 7597
   },
   "tiers": [
     {
@@ -23,7 +23,7 @@
         {
           "id": "1104974309295923201",
           "username": "painlesmaster3",
-          "displayName": "Painlesmaster3 (Medina, OH)",
+          "displayName": "PainlesXaster3 (Xedina, OH)",
           "avatarURL": "assets/avatars/1104974309295923201.png"
         }
       ]
@@ -33,16 +33,16 @@
       "label": "Coverage Experts",
       "members": [
         {
+          "id": "1132908259162992712",
+          "username": "awcoal",
+          "displayName": "🎄AWCoal (NJ’s Greatest Warrior)",
+          "avatarURL": "assets/avatars/1132908259162992712.png"
+        },
+        {
           "id": "770787602583388170",
           "username": "apocalypsenow",
           "displayName": "apoc (Southeast MI)",
           "avatarURL": "assets/avatars/770787602583388170.png"
-        },
-        {
-          "id": "1132908259162992712",
-          "username": "awcoal",
-          "displayName": "AWCoal (NJ’s Greatest Warrior)",
-          "avatarURL": "assets/avatars/1132908259162992712.png"
         },
         {
           "id": "796835065287934042",
@@ -63,12 +63,6 @@
           "avatarURL": "assets/avatars/1134660169456955433.png"
         },
         {
-          "id": "750809384187199561",
-          "username": "nova_wx12",
-          "displayName": "Nova (Lowell, MA)",
-          "avatarURL": "assets/avatars/750809384187199561.png"
-        },
-        {
           "id": "655579190711681033",
           "username": "speedtape_3995",
           "displayName": "Speedtape",
@@ -79,12 +73,6 @@
           "username": "busybird15",
           "displayName": "The Busy Bird (Fort Wayne)",
           "avatarURL": "assets/avatars/1061023304862933122.png"
-        },
-        {
-          "id": "1409029489119461397",
-          "username": "tiggre2",
-          "displayName": "tiger (Hanoi, Vietnam)",
-          "avatarURL": "assets/avatars/1409029489119461397.png"
         },
         {
           "id": "364919496546320384",
