@@ -1232,7 +1232,7 @@ function SnowcallSection() {
   const shots = [
     { src: 'assets/snowcall-map.webp',    alt: 'Snowcall map of snow day chances and closings during a storm' },
     { src: 'assets/snowcall-chance.webp', alt: 'Snowcall showing an 86% chance of a closing or delay' },
-    { src: 'assets/snowcall-closed.webp', alt: 'Snowcall showing that a school is closed' },
+    { src: 'assets/snowcall-closed-fox.webp', alt: 'Snowcall showing that an elementary school is closed' },
   ];
 
   return h('section', { id: 'snowcall', className: 'xw-split-section' },
@@ -1394,11 +1394,11 @@ function App() {
   return h(React.Fragment, null,
     h(Nav),
     h(Hero),
+    h(SnowcallSection),
     h(RadarAppSection),
     h(RadarWebSection),
     h(SnowballPromoSection),
     h(FeaturesSection),
-    h(SnowcallSection),
     h(PreviewSection),
     h(Footer)
   );
