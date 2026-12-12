@@ -1129,6 +1129,7 @@ function PreviewSection() {
 
 const APP_STORE_URL = 'https://apps.apple.com/us/app/xtreme-weather-pro-radar/id6744540041';
 const WEB_RADAR_URL = 'https://radar.xtremewx.com';
+const SNOWCALL_APP_URL = 'https://apps.apple.com/us/app/snowcall-snow-day-chances/id6846245507';
 
 function RadarWebSection() {
   const features = [
@@ -1213,6 +1214,58 @@ function RadarAppSection() {
         ...shots.map((s, i) =>
           h('figure', { key: i, className: 'xw-phone-shot' },
             h('img', { src: s.src, alt: s.alt, width: 520, height: 1073, loading: 'lazy', draggable: 'false' })
+          )
+        )
+      )
+    )
+  );
+}
+
+// Snowcall, launched 12/12/2026. The phones show made-up schools and a replayed storm, so no real school is in an ad.
+function SnowcallSection() {
+  const features = [
+    ['Your actual school', 'The chance of a closing or delay for nearly every public school in America, updated every hour.'],
+    ['Know when they call it', 'Get an alert on your iPhone when your district posts a closing or delay.'],
+    ['A live map', 'Watch the chances and closings spread across the country during a storm.'],
+  ];
+
+  const shots = [
+    { src: 'assets/snowcall-map.webp',    alt: 'Snowcall map of snow day chances and closings during a storm' },
+    { src: 'assets/snowcall-chance.webp', alt: 'Snowcall showing an 86% chance of a closing or delay' },
+    { src: 'assets/snowcall-closed.webp', alt: 'Snowcall showing that a school is closed' },
+  ];
+
+  return h('section', { id: 'snowcall', className: 'xw-split-section' },
+    h('div', { className: 'section-inner xw-split' },
+      h('div', { className: 'xw-copy-block' },
+        h('h2', { className: 'section-title' }, 'Snow day', h('br'), 'tomorrow?'),
+        h('p', { className: 'section-body' },
+          'Meet Snowcall, our new app that tells you if you\u2019re getting a snow day. It\u2019s free with no ads, on iPhone and on the web.'
+        ),
+        h('div', { className: 'xw-feature-list' },
+          ...features.map((f, i) =>
+            h('div', { key: i, className: 'xw-feature-row' },
+              h('img', { src:'assets/othericons/success.png', alt:'', className:'xw-feature-check' }),
+              h('span', null, h('strong', null, f[0]), ' ', f[1])
+            )
+          )
+        ),
+        h('div', { className: 'xw-app-ctas' },
+          h('a', { href: SNOWCALL_APP_URL, target:'_blank', rel:'noopener', className:'btn-primary', style:{ display:'inline-flex', alignItems:'center', gap:9 } },
+            h('i', { className:'fab fa-apple', 'aria-hidden':'true', style:{ fontSize:18 } }),
+            'Get Snowcall',
+            h('img', { src:'assets/arrow-up-right-small.png', alt:'', className:'btn-arrow-img' })
+          ),
+          h('a', { href: 'https://snowcall.xtremewx.com/', className:'btn-ghost-arrow xw-inline-cta' },
+            'Check your school',
+            h('img', { src:'assets/arrow-up-right-small.png', alt:'', loading:'lazy' })
+          )
+        )
+      ),
+      h('div', { className: 'xw-phone-gallery', 'aria-label': 'Snowcall app screens' },
+        ...shots.map((s, i) =>
+          h('figure', { key: i, className: 'xw-phone-shot' },
+            h('img', { src: s.src, alt: s.alt, width: 520, height: 1102, loading: 'lazy', draggable: 'false' })
           )
         )
       )
@@ -1345,6 +1398,7 @@ function App() {
     h(RadarWebSection),
     h(SnowballPromoSection),
     h(FeaturesSection),
+    h(SnowcallSection),
     h(PreviewSection),
     h(Footer)
   );
