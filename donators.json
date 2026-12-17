@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:41:28.000Z",
+  "updatedAt": "2026-12-17T01:13:44.077Z",
   "updatedBy": {
     "id": "system",
     "tag": "auto-sync (donation)"
@@ -7,24 +7,16 @@
   "guild": {
     "id": "1077714936056250388",
     "name": "Xtreme Weather",
-    "memberCount": 7588
+    "memberCount": 7594
   },
-  "allTimeTotal": 1074.44,
-  "monthlyRaised": 5,
+  "allTimeTotal": 1099.44,
+  "monthlyRaised": 30,
   "monthlyGoal": 50,
   "tiers": [
     {
       "key": "donator",
       "label": "Donators",
       "members": [
-        {
-          "username": "dynafolf",
-          "displayName": "? (Pike County, PA)",
-          "avatar": "assets/avatars/1324763970271314023.png",
-          "banner": null,
-          "amount": 5,
-          "donatedAt": "2026-05-19T15:58:40.000Z"
-        },
         {
           "username": "starzoneeee_xp",
           "displayName": "❄️・SYRUS・ ❄️ ・COLUMBUS OH",
@@ -98,8 +90,16 @@
           "donatedAt": "2026-04-27T00:20:15.000Z"
         },
         {
+          "username": "wxoutlaw",
+          "displayName": "FrostBight",
+          "avatar": "assets/avatars/626259765537800212.png",
+          "banner": null,
+          "amount": 69.67,
+          "donatedAt": "2026-04-27T01:55:39.000Z"
+        },
+        {
           "username": "gabrielkramp.",
-          "displayName": "Gabriel Kramp (Central MA)",
+          "displayName": "Gabriel Kramp (Lynchburg, VA)",
           "avatar": "assets/avatars/1298379997689679966.png",
           "banner": null,
           "amount": 40,
@@ -170,6 +170,14 @@
           "donatedAt": "2026-01-01T05:48:41.000Z"
         },
         {
+          "username": "dynafolf",
+          "displayName": "Olw (Pike County, PA)",
+          "avatar": "assets/avatars/1324763970271314023.png",
+          "banner": null,
+          "amount": 5,
+          "donatedAt": "2026-05-19T15:58:40.000Z"
+        },
+        {
           "username": "silliphilly",
           "displayName": "Philly",
           "avatar": "assets/avatars/1133479873155956878.png",
@@ -198,8 +206,8 @@
           "displayName": "Robby",
           "avatar": "assets/avatars/609961976092950528.png",
           "banner": null,
-          "amount": 324.04,
-          "donatedAt": "2026-07-03T04:22:50.000Z"
+          "amount": 349.04,
+          "donatedAt": "2026-12-17T01:13:07.000Z"
         },
         {
           "username": "rock_pebble122",
