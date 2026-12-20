@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:15:44.536Z",
+  "updatedAt": "2026-12-20T06:45:33.623Z",
   "updatedBy": {
     "id": "system",
     "tag": "auto-sync (donation)"
@@ -7,10 +7,10 @@
   "guild": {
     "id": "1077714936056250388",
     "name": "Xtreme Weather",
-    "memberCount": 7594
+    "memberCount": 7588
   },
-  "allTimeTotal": 1100.44,
-  "monthlyRaised": 31,
+  "allTimeTotal": 1110.44,
+  "monthlyRaised": 41,
   "monthlyGoal": 50,
   "tiers": [
     {
@@ -107,7 +107,7 @@
         },
         {
           "username": "gabrielkramp.",
-          "displayName": "Gabriel Kramp (Lynchburg, VA)",
+          "displayName": "Gabriel Kramp (AA 1194)",
           "avatar": "assets/avatars/1298379997689679966.png",
           "banner": null,
           "amount": 40,
@@ -246,8 +246,8 @@
           "displayName": "Speedtape",
           "avatar": "assets/avatars/655579190711681033.png",
           "banner": null,
-          "amount": 112.12,
-          "donatedAt": "2026-07-06T20:39:37.000Z"
+          "amount": 122.12,
+          "donatedAt": "2026-12-20T06:44:59.000Z"
         },
         {
           "username": "tiggre2",
