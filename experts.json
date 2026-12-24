@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T19:09:31.532Z",
+  "updatedAt": "2026-12-24T00:15:13.214Z",
   "updatedBy": {
-    "id": "655579190711681033",
-    "tag": "speedtape_3995"
+    "id": "582394159546236948",
+    "tag": "wxtership"
   },
   "guild": {
     "id": "1077714936056250388",
     "name": "Xtreme Weather",
-    "memberCount": 7597
+    "memberCount": 7581
   },
   "tiers": [
     {
@@ -23,7 +23,7 @@
         {
           "id": "1104974309295923201",
           "username": "painlesmaster3",
-          "displayName": "PainlesXaster3 (Xedina, OH)",
+          "displayName": "Painlesmaster3 (Medina, OH)",
           "avatarURL": "assets/avatars/1104974309295923201.png"
         }
       ]
@@ -33,9 +33,15 @@
       "label": "Coverage Experts",
       "members": [
         {
+          "id": "1247483908078174223",
+          "username": "kililian",
+          "displayName": "☆",
+          "avatarURL": "assets/avatars/1247483908078174223.png"
+        },
+        {
           "id": "1132908259162992712",
           "username": "awcoal",
-          "displayName": "🎄AWCoal (NJ’s Greatest Warrior)",
+          "displayName": "🎄AWCoal (NJ’s Crispiest Cutlet)",
           "avatarURL": "assets/avatars/1132908259162992712.png"
         },
         {
@@ -47,7 +53,7 @@
         {
           "id": "796835065287934042",
           "username": "caleb_dont",
-          "displayName": "caleb_dont (Rexburg, ID)",
+          "displayName": "caleb_dont (Round Rock, TX)",
           "avatarURL": "assets/avatars/796835065287934042.png"
         },
         {
@@ -61,6 +67,12 @@
           "username": "veilednightmare",
           "displayName": "luna, tiansha star",
           "avatarURL": "assets/avatars/1134660169456955433.png"
+        },
+        {
+          "id": "770436117919957042",
+          "username": "montcopa11",
+          "displayName": "montcopaWx [Huntingdon Vly, PA]",
+          "avatarURL": "assets/avatars/770436117919957042.png"
         },
         {
           "id": "655579190711681033",
@@ -79,6 +91,12 @@
           "username": "vb__",
           "displayName": "VB (Tuscaloosa, AL)",
           "avatarURL": "assets/avatars/364919496546320384.png"
+        },
+        {
+          "id": "311937661046751233",
+          "username": "oxles",
+          "displayName": "WinchesterWx (Louisville, KY)",
+          "avatarURL": "assets/avatars/311937661046751233.png"
         }
       ]
     }
